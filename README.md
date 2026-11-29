@@ -69,7 +69,7 @@ O gerador lê a expressão digitada e a transforma em uma árvore, respeitando a
 - [Carlos Vinicius Dias Souza]
 - [Lara Cibele Rodrigues de Jesus]
 - [Ruan Alberto Santana Cirqueira]
-  **Professor:** Marcelo Lopes Monteiro 
+| **Professor** | Nirton Afonso de Oliveira Filho |
 
 
 ## 📚 Contexto acadêmico
