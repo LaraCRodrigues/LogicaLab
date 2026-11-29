@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>LógicaLab – Tabela Verdade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <div class="acess" role="group" aria-label="Opções de acessibilidade">
+        <div class="wrap">
+            <span>Acessibilidade:</span>
+            <button id="fm" type="button" aria-label="Diminuir tamanho do texto">A−</button>
+            <button id="fp" type="button" aria-label="Aumentar tamanho do texto">A+</button>
+            <button id="ac" type="button" aria-pressed="false">Alto contraste</button>
+        </div>
+    </div>
+    <header class="top">
+        <div class="wrap">
+            <a class="logo" href="#inicio"><i>∧</i>LógicaLab</a>
+            <nav class="menu" aria-label="Menu principal">
+                <a href="#aprender">Aprender</a><a href="#gerador">Gerador</a><a href="#quiz">Quiz</a>
+                <button id="tema" type="button" aria-label="Alternar tema claro e escuro">🌙</button>
+            </nav>
+        </div>
+    </header>
+    <div class="wrap" id="inicio">
+        <div class="hero">
+            <div>
+                <span class="tag">Plataforma educativa de lógica</span>
+                <h1>Aprenda tabela verdade na prática</h1>
+                <p class="lead">Aprenda tabela verdade em três passos: entenda os operadores, monte tabelas de qualquer
+                    expressão e teste o que aprendeu.</p>
+                <div class="cta"><a class="btn main" href="#aprender">Começar a aprender</a><a class="btn"
+                        href="#gerador">Ir para o gerador</a></div>
+            </div>
+            <div class="demo" aria-hidden="true">
+                <p class="mu">Exemplo: A ∧ B</p>
+                <table class="mini">
+                    <tr>
+                        <th>A</th>
+                        <th>B</th>
+                        <th class="main">A ∧ B</th>
+                    </tr>
+                    <tr>
+                        <td>V</td>
+                        <td>V</td>
+                        <td class="v">V</td>
+                    </tr>
+                    <tr>
+                        <td>V</td>
+                        <td>F</td>
+                        <td class="f">F</td>
+                    </tr>
+                    <tr>
+                        <td>F</td>
+                        <td>V</td>
+                        <td class="f">F</td>
+                    </tr>
+                    <tr>
+                        <td>F</td>
+                        <td>F</td>
+                        <td class="f">F</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <div class="steps">
+            <a class="step" href="#aprender"><b>1</b>Aprender<span>Entenda os operadores</span></a>
+            <a class="step" href="#gerador"><b>2</b>Gerador<span>Monte tabelas de qualquer expressão</span></a>
+            <a class="step" href="#quiz"><b>3</b>Quiz<span>Teste o que aprendeu</span></a>
+        </div>
+    </div>
+    <main class="wrap" id="conteudo" tabindex="-1">
+
+        <section id="aprender" aria-labelledby="t1">
+            <div class="eyebrow">Passo 1</div>
+            <h2 id="t1">1. Aprender os operadores</h2>
+            <p class="mu">Uma proposição é uma frase que só pode ser verdadeira (V) ou falsa (F). Os operadores combinam
+                proposições. A tabela verdade mostra o resultado para todas as combinações possíveis.</p>
+            <div class="grid" id="ops"></div>
+        </section>
+
+        <section id="gerador" aria-labelledby="t2">
+            <div class="eyebrow">Passo 2</div>
+            <h2 id="t2">2. Gerador de tabela verdade</h2>
+            <p class="mu" id="dica">Digite uma expressão com as letras A a Z ou use os botões. Atalhos do teclado: !
+                (não), &amp; (e), | (ou), ^ (ou exclusivo), -&gt; (se...então), &lt;-&gt; (se e somente se).</p>
+            <label for="expr" class="rot">Expressão lógica</label>
+            <input type="text" id="expr" value="(A ∧ B) → C" autocomplete="off" spellcheck="false"
+                aria-describedby="dica">
+            <div class="row" id="syms" role="group" aria-label="Símbolos lógicos"></div>
+            <div class="row"><button class="go" id="gen">Gerar tabela</button><button id="clr">Limpar</button></div>
+            <div class="row mu" style="align-items:center">Exemplos:</div>
+            <div class="row" id="exs" role="group" aria-label="Exemplos prontos"></div>
+            <div id="out" aria-live="polite"></div>
+        </section>
+
+        <section id="quiz" aria-labelledby="t3">
+            <div class="eyebrow">Passo 3</div>
+            <h2 id="t3">3. Quiz</h2>
+            <p class="mu">Responda sem consultar a tabela. A explicação aparece depois de cada resposta.</p>
+            <div class="q" id="qt" tabindex="-1"></div>
+            <div class="row"><button class="go" id="bv">Verdadeiro</button><button class="go"
+                    id="bf">Falso</button><button id="bn" hidden>Próxima pergunta</button></div>
+            <div id="fb" role="status" aria-live="polite"></div>
+            <p class="mu" id="sc">Acertos: 0 de 0</p>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <div><a class="logo" href="#inicio"><i>∧</i>LógicaLab</a>
+                <p>Projeto educativo sobre lógica proposicional. Convenção: a primeira linha da tabela é sempre toda V.
+                </p>
+            </div>
+            <nav class="menu" aria-label="Rodapé"><a href="#aprender">Aprender</a><a href="#gerador">Gerador</a><a
+                    href="#quiz">Quiz</a></nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
