@@ -65,10 +65,10 @@ O gerador lê a expressão digitada e a transforma em uma árvore, respeitando a
 
 ## 👥 Equipe
 
-- [Nome 1]
-- [Nome 2]
-- [Nome 3]
-- [Nome 4]
+- [Aquiles Maciel Amaral]
+- [Carlos Vinicius Dias Souza]
+- [Lara Cibele Rodrigues de Jesus]
+- [Ruan Alberto Santana Cirqueira]
 
 ## 📚 Contexto acadêmico
 
